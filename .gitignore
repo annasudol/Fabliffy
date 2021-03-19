@@ -2,3 +2,6 @@
 /public/build/
 
 .DS_Store
+
+commit.sh
+config.bat
